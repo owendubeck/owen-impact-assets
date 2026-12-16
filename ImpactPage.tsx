@@ -1065,7 +1065,7 @@ function ImpactPage() {
 
 
 /**
- * @framerSupportedLayoutWidth any-prefer-fixed
+ * @framerSupportedLayoutWidth any
  * @framerSupportedLayoutHeight auto
  * @framerIntrinsicWidth 1440
  */
